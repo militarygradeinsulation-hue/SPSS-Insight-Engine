@@ -1,0 +1,6 @@
+{
+  "name": "SPSS Insight Engine",
+  "description": "A professional-grade SPSS data explorer that reads .sav files perfectly, providing automated statistical summaries, variable mapping, and AI-powered insights.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
